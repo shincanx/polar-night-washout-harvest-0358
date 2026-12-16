@@ -1,0 +1,5 @@
+Builder entry make.fun ENTRY 2. Bounty Polar Night SOL Hourly Sprint, slug u-gentle-badger-68-polar-night-sol-c2a96242, entries_made=1, deadline 2026-12-18T00:00:00Z. JANGAN buka direktori entry lama.
+Ikuti ~/AGENTS.md, ~/MEMORY.md, guide Makefun.md. Requirements+rules via makefun-api.mjs; format entry & scoring deterministik persis; repo baru hanya GitHub-backed (repo_url required).
+Leaderboard: patokan zona bayar (skor terbayar terbawah, pola top). Iterasi lokal beberapa putaran: minimal 6 kandidat strategi/parameter sudut berbeda, backtest sah tanpa lookahead pada data kit/sample/API sesuai rules, metrik vs patokan. Kalau tidak ada kandidat mendekati zona bayar, handoff tanpa build.
+Layak → kit FRESH ~/workspace/makefun/polarsol-e2-0358-kit, entry BARU ~/workspace/makefun/polarsol-e2-0358 (flag→rebuild nol), main entry.txt persis $MAKEFUN_OUTPUT_DIR, prompt.txt, README badge+link bila GitHub-backed, tulis→jalanin→EDIT→jalanin→commit, repo+About+push bila wajib.
+JANGAN submit. Handoff lengkap + tabel metrik. Tanpa secret.
